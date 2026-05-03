@@ -64,7 +64,7 @@ export default function LandingPage() {
           handle: "@gen_creator",
           testimonial: "The video generation is beyond my wildest dreams!",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/remote-woman-working-modern-house-giving-voice-command-tablet-with-smart-home-application-lights-turning_482257-2265.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/remote-woman-working-modern-house-giving-voice-command-tablet-with-smart-home-application-lights-turning_482257-2265.jpg?_wi=1",
           imageAlt: "ai art dashboard dark ui",
         },
         {
@@ -72,7 +72,7 @@ export default function LandingPage() {
           handle: "@digital_artist",
           testimonial: "Incredible image quality in seconds.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/examining-moleculat-model_1098-19569.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/examining-moleculat-model_1098-19569.jpg?_wi=1",
           imageAlt: "ai art dashboard dark ui",
         },
         {
@@ -80,7 +80,7 @@ export default function LandingPage() {
           handle: "@ai_enthusiast",
           testimonial: "My story workflow just got a major upgrade.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/abstract-bokeh-background-with-star-shaped-lights_23-2147815135.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/abstract-bokeh-background-with-star-shaped-lights_23-2147815135.jpg?_wi=1",
           imageAlt: "ai art dashboard dark ui",
         },
         {
@@ -88,7 +88,7 @@ export default function LandingPage() {
           handle: "@design_pro",
           testimonial: "The community challenges are truly inspiring.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/ai-robotic-operations-tablet_1387-649.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/ai-robotic-operations-tablet_1387-649.jpg?_wi=1",
           imageAlt: "ai art dashboard dark ui",
         },
         {
@@ -96,7 +96,7 @@ export default function LandingPage() {
           handle: "@tech_wiz",
           testimonial: "Best AI creative suite on the web today.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/natural-rock-formations-landscape_23-2151723077.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/natural-rock-formations-landscape_23-2151723077.jpg?_wi=1",
           imageAlt: "ai art dashboard dark ui",
         },
       ]}
@@ -110,7 +110,7 @@ export default function LandingPage() {
           href: "#",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/remote-woman-working-modern-house-giving-voice-command-tablet-with-smart-home-application-lights-turning_482257-2265.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/remote-woman-working-modern-house-giving-voice-command-tablet-with-smart-home-application-lights-turning_482257-2265.jpg?_wi=2"
       mediaAnimation="slide-up"
       avatars={[
         {
@@ -169,17 +169,17 @@ export default function LandingPage() {
         {
           title: "AI Image Generation",
           description: "High-quality, prompt-to-image conversion.",
-          imageSrc: "http://img.b2bpic.net/free-photo/examining-moleculat-model_1098-19569.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/examining-moleculat-model_1098-19569.jpg?_wi=2",
         },
         {
           title: "AI Video Engine",
           description: "Bring your ideas to life with cinematic AI video generation.",
-          imageSrc: "http://img.b2bpic.net/free-photo/abstract-bokeh-background-with-star-shaped-lights_23-2147815135.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/abstract-bokeh-background-with-star-shaped-lights_23-2147815135.jpg?_wi=2",
         },
         {
           title: "Short Story Crafting",
           description: "Generate unique narrative content in seconds.",
-          imageSrc: "http://img.b2bpic.net/free-photo/ai-robotic-operations-tablet_1387-649.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/ai-robotic-operations-tablet_1387-649.jpg?_wi=2",
         },
       ]}
       title="Built for Creators"
@@ -198,7 +198,7 @@ export default function LandingPage() {
           id: "p1",
           name: "Dream Landscape",
           price: "AI-Gen",
-          imageSrc: "http://img.b2bpic.net/free-photo/natural-rock-formations-landscape_23-2151723077.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/natural-rock-formations-landscape_23-2151723077.jpg?_wi=2",
         },
         {
           id: "p2",
