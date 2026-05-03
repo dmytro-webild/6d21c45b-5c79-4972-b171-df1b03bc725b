@@ -33,6 +33,7 @@ export default function LandingPage() {
       navItems={[
         { name: "Home", id: "hero" },
         { name: "Features", id: "features" },
+        { name: "Products", id: "products" },
         { name: "Pricing", id: "pricing" },
         { name: "Support", id: "contact" },
       ]}
